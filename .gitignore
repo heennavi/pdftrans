@@ -178,3 +178,8 @@ cython_debug/
 uv.lock
 *.pdf
 *.docx
+
+# PDFMathTranslate Specific
+PDFMathTranslate_Release_Linux/
+PDFMathTranslate_Standalone_Linux.tar.gz
+*.tar.gz
