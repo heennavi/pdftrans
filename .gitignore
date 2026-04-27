@@ -183,3 +183,4 @@ uv.lock
 PDFMathTranslate_Release_Linux/
 PDFMathTranslate_Standalone_Linux.tar.gz
 *.tar.gz
+!gui_flutter/lib/
